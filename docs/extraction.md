@@ -107,8 +107,11 @@ exact release string before Chapter 6 cites it, via
 - **Ki, Kd and percent-inhibition rows.** Ki totals 11 for HSD1 and 3 for HSD2 —
   too few to affect a pair-level result. IC50 only is the headline; see open
   question 2 in the plan.
-- **Non-human orthologs.** No organism filter was applied at retrieval, so rodent
-  rows may be present and are removed at funnel step 2 rather than here.
+- **Non-human orthologs.** None can be present. `CHEMBL3181` and `CHEMBL2789`
+  *are* the human proteins; rodent orthologs carry different target ids. The
+  funnel's human step is therefore an assertion, not a filter, and removes zero
+  rows by construction. (An earlier version of this file wrongly said rodent rows
+  were filtered downstream.)
 - **No filtering of any other kind.** These files are the unfiltered API response.
   Every exclusion happens downstream in `hsd/clean.py` and is logged in
   `reports/filter_log.csv`.

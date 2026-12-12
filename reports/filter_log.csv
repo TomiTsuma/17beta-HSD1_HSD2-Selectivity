@@ -1,0 +1,11 @@
+step,rule,n_in,n_out,removed,hsd1,hsd2,note
+0,raw retrieved,1820,1820,0,955,865,Served by the ChEMBL MCP tool. Live rele...
+1,assay_type == B,1820,1749,71,902,847,functional and ADME endpoints are not comparable potencies
+2,human target,1749,1749,0,902,847,guaranteed by target id; orthologs have distinct ids
+3,bao_format != BAO_0000219,1749,1456,293,688,768,cell-based format; potency confounded by permeability and efflux
+4,"standard_type in ('IC50', 'Ki')",1456,1456,0,688,768,"carried as a column, never pooled silently"
+5,units == nM and value > 0,1456,1411,45,678,733,precondition for pActivity
+6,data_validity_comment is null,1411,1410,1,677,733,removes transcription and author-error rows
+7,potential_duplicate == 0,1410,1295,115,622,673,drops cited rather than measured values
+8,relation is = or censored,1295,1295,0,622,673,108 censored rows flagged and retained
+9,"pActivity in (3.0, 12.0)",1295,1295,0,622,673,range sanity on the log scale
