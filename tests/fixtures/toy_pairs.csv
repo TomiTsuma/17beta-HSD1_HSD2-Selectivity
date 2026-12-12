@@ -1,0 +1,7 @@
+pair_id,document_chembl_id,scaffold_id,delta
+p1,D1,S1,2.0
+p2,D1,S2,2.5
+p3,D1,S3,1.8
+p4,D2,S1,3.1
+p5,D2,S2,3.4
+p6,D2,S3,2.8
